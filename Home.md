@@ -16,7 +16,7 @@ steps:
 - [Basic setup](Basic-setup)
 - [Matrix setup](Matrix-setup)
 
-> A sample workflow can be found in this [workflow.yaml](https://github.com/cedx/setup-hashlink/blob/main/.github/workflows/main.yaml) file.
+> A sample workflow can be found in this [workflow.yaml](https://github.com/cedx/setup-hashlink/blob/main/example/workflow.yaml) file.
 
 ## See also
 - [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
