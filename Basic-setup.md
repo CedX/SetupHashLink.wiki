@@ -1,4 +1,4 @@
-Setup a specific version of the HashLink VM:
+Setup a specific version of the [HashLink VM](https://hashlink.haxe.org):
 
 ```yaml
 jobs:
