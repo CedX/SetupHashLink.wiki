@@ -1,4 +1,4 @@
-Setup multiple versions of the HashLink VM on multiple operating systems:
+Setup multiple versions of the [HashLink VM](https://hashlink.haxe.org) on multiple operating systems:
 
 ```yaml
 jobs:
