@@ -1,4 +1,4 @@
-By default, this action will install the latest release of the [HashLink VM](https://hashlink.haxe.org) corresponding to the current host platform.  
+By default, this action will install the latest stable release of the [HashLink VM](https://hashlink.haxe.org) corresponding to the current host platform.  
 You can customize the downloaded release with the following input:
 
 ## **version**: string
