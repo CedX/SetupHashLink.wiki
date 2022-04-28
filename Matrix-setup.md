@@ -10,7 +10,7 @@ jobs:
         platform: [macos-latest, ubuntu-latest, windows-latest]
         version: [1.x, latest]
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v3
       - uses: lix-pm/setup-lix@master
       - uses: cedx/setup-hashlink@v2
         with:
