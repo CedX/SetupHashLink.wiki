@@ -22,4 +22,4 @@ steps:
 - [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
 - [GitHub marketplace](https://github.com/marketplace/actions/setup-hashlink-vm)
 - [API reference](https://cedx.github.io/setup-hashlink)
-- [Code coverage](https://coveralls.io/github/cedx/setup-hashlink)
+- [Code coverage](https://app.codecov.io/gh/cedx/setup-hashlink)
