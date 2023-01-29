@@ -6,8 +6,8 @@ The version constraint of the HashLink VM (optional, defaults to `latest`).
 Allowed values are:
 
 - `latest` or `*`: the latest stable release of the virtual machine.
-- a loose version number: `^1.0.0`, `~1.11.0`, etc.
-- a strict version number: `1.0.0`, `=1.11.0`, etc.
-- a version specification: `1.10.x`, `>=1.0.0 <1.11.0`, `=1.0.0 || ^1.10.0`, etc.
+- a loose version number: `^1.0.0`, `~1.13.0`, etc.
+- a strict version number: `1.0.0`, `=1.13.0`, etc.
+- a version specification: `1.10.x`, `>=1.0.0 <1.13.0`, `=1.0.0 || ^1.10.0`, etc.
 
 > The version constraint follows the syntax and semantics of the [semver](https://www.npmjs.com/package/semver) package.
