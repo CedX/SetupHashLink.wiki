@@ -9,7 +9,7 @@ jobs:
       - uses: lix-pm/setup-lix@master
       - uses: cedx/setup-hashlink@v2
         with:
-          version: 1.11.0
+          version: 1.13.0
       - run: hl --version
       - run: lix download
       - run: haxe test.hxml
