@@ -7,7 +7,7 @@ Setup the HashLink VM in a workflow:
 
 ```yaml
 steps:
-  - uses: cedx/setup-hashlink@v2
+  - uses: cedx/setup-hashlink@v3
   - run: hl --version
 ```
 
