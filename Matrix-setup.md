@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - uses: lix-pm/setup-lix@master
-      - uses: cedx/setup-hashlink@v2
+      - uses: cedx/setup-hashlink@v3
         with:
           version: ${{matrix.version}}
       - run: hl --version
