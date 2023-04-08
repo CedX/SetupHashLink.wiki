@@ -21,5 +21,5 @@ steps:
 ## See also
 - [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
 - [GitHub marketplace](https://github.com/marketplace/actions/setup-hashlink-vm)
-- [API reference](https://cedx.github.io/setup-hashlink)
+- [API reference](https://docs.belin.io/setup-hashlink)
 - [Code coverage](https://app.codecov.io/gh/cedx/setup-hashlink)
