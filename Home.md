@@ -9,9 +9,12 @@ Set up the HashLink VM in a workflow:
 
 ```yaml
 steps:
-  - uses: cedx/setup-hashlink@v4
+  - uses: cedx/setup-hashlink@v5
   - run: hl --version
 ```
+
+> [!NOTE]
+> A sample workflow can be found in this [workflow.yaml](https://github.com/cedx/setup-hashlink/blob/main/example/workflow.yaml) file.
 
 ## Usage
 - [Inputs](Inputs)
