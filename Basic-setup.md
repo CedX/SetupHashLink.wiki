@@ -3,7 +3,7 @@ Set up a specific version of the [HashLink VM](https://hashlink.haxe.org):
 ```yaml
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - uses: lix-pm/setup-lix@master
