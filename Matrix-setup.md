@@ -7,7 +7,7 @@ jobs:
     runs-on: ${{matrix.platform}}
     strategy:
       matrix:
-        platform: [ubuntu-latest, windows-latest]
+        platform: [macos-latest, ubuntu-latest, windows-latest]
         version: [1.x, latest]
     steps:
       - uses: actions/checkout@v4
