@@ -11,4 +11,4 @@ Allowed values are:
 - a version specification: `1.14.x`, `>=1.0.0 <1.14.0`, `=1.0.0 || ^1.14.0`, etc.
 
 > [!NOTE]
-> The version constraint follows the syntax and semantics of the [tink_semver](https://github.com/haxetink/tink_semver) package.
+> The version constraint follows the syntax and semantics of the [semver](https://www.npmjs.com/package/semver) package.
