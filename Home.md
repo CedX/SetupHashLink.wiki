@@ -20,3 +20,6 @@ steps:
 - [Inputs](Inputs)
 - [Basic setup](Basic-setup)
 - [Matrix setup](Matrix-setup)
+
+## See also
+- [API reference](https://cedx.github.io/setup-hashlink)
