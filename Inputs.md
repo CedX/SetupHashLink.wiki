@@ -5,7 +5,7 @@ You can customize the downloaded release with the following input:
 The version constraint of the HashLink VM (optional, defaults to `latest`).  
 Allowed values are:
 
-- `latest` or `*`: the latest stable release of the virtual machine.
+- `latest` or `*`: the latest stable release.
 - a loose version number: `1`, `1.15`, etc.
 - a strict version number: `=1.0.0`, `=1.15.0`, etc.
 - a version specification: `<=1`, `>=1.15`, etc.
