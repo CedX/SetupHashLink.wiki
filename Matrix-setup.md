@@ -8,7 +8,7 @@ jobs:
     strategy:
       matrix:
         platform: [macos-latest, ubuntu-latest, windows-latest]
-        version: [1.x, latest]
+        version: [<=1.10, latest]
     steps:
       - uses: actions/checkout@v5
       - uses: lix-pm/setup-lix@master
