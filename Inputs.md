@@ -11,5 +11,5 @@ Allowed values are:
 - a version specification: `<=1`, `>=1.15`, etc.
 
 > [!NOTE]
-> The version constraint uses a very basic syntax and algorithm, but it should suffice in most cases.  
+> The version constraint uses a very basic [syntax and algorithm](https://github.com/cedx/setup-hashlink/blob/main/src/Release.psm1#L117), but it should suffice in most cases.  
 > If this isn't enough, feel free to [open an issue](https://github.com/cedx/setup-hashlink/issues).
