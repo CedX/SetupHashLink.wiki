@@ -11,4 +11,5 @@ Allowed values are:
 - a version specification: `<=1`, `>=1.15`, etc.
 
 > [!NOTE]
-> The version constraint follows the syntax and semantics of the [semver](https://www.npmjs.com/package/semver) package.
+> The version constraint uses a very basic syntax and algorithm, but it should suffice in most cases.  
+> If this isn't enough, feel free to open an issue.
