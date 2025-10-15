@@ -10,9 +10,9 @@ jobs:
         platform: [macos-latest, ubuntu-latest, windows-latest]
         version: [1.x, latest]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: lix-pm/setup-lix@master
-      - uses: cedx/setup-hashlink@v6
+      - uses: cedx/setup-hashlink@v7
         with:
           version: ${{matrix.version}}
       - run: hl --version
