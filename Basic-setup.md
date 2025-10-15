@@ -5,11 +5,11 @@ jobs:
   test:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: lix-pm/setup-lix@master
-      - uses: cedx/setup-hashlink@v6
+      - uses: cedx/setup-hashlink@v7
         with:
-          version: 1.14.0
+          version: 1.15.0
       - run: hl --version
       - run: lix download
       - run: haxe test.hxml
