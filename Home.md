@@ -9,7 +9,7 @@ Set up the HashLink VM in a workflow:
 
 ```yaml
 steps:
-  - uses: cedx/setup-hashlink@v7
+  - uses: cedx/setup-hashlink@v8
   - run: hl --version
 ```
 
