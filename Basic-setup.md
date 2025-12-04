@@ -7,7 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: lix-pm/setup-lix@master
-      - uses: cedx/setup-hashlink@v7
+      - uses: cedx/setup-hashlink@v8
         with:
           version: =1.15.0
       - run: hl --version
